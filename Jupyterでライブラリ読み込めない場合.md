@@ -1,3 +1,3 @@
-##環境にライブラリ入れたのにjupyter起動すると読み込めない...
+##環境にライブラリ入れたのにjupyter起動すると読み込めない
 jupyter起動時のライブラリパスが環境と異なる。kernelを設定する。<br>
 https://qiita.com/tk_01/items/9d3961e386714b67f732
